@@ -17,7 +17,7 @@ function About() {
           <div>
             <dt>Role</dt>
             <dd>
-              {profile.role} at {profile.company}
+              {profile.role}
             </dd>
           </div>
           <div>
