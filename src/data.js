@@ -63,7 +63,7 @@ export const experience = [
     version: "v2.0",
     company: "Arcitech.ai",
     role: "React Developer",
-    period: "Nov 2025 — Nov 2026",
+    period: "Aug 2025 — Nov 2026",
     place: "Navi Mumbai",
     current: false,
     summary:
@@ -128,8 +128,8 @@ export const projects = [
       "Pagination, sorting, validation and exception handling with Spring Data JPA",
       "Frontend deployed on Vercel, backend on Render",
     ],
-    live: "#", // TODO: add live demo URL
-    code: "#", // TODO: add GitHub URL
+    live: "https://employee-management-system-frontend-lime.vercel.app/", // TODO: add live demo URL
+    code: "https://github.com/Shubhangi555/employee-management-system", // TODO: add GitHub URL
   },
   {
     title: "AI Interview Simulator",
