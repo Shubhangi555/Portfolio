@@ -1,4 +1,3 @@
-
 // Single source of truth for all portfolio content.
 // Edit copy, links and projects here — components only handle presentation.
 
@@ -22,90 +21,42 @@ import Postman from "./Assets/TechIcons/Postman.svg";
 import VSCode from "./Assets/TechIcons/vscode.svg";
 import Chrome from "./Assets/TechIcons/Google Chrome.svg";
 
-// ==================================================
-// PROFILE
-// ==================================================
-
 export const profile = {
   firstName: "Shubhangi",
   lastName: "Bhosale",
   initials: "SB",
   role: "React Developer | Java Full Stack Developer",
-  company: "Previously at Arcitech.ai",
+  company: "Arcitech",
   location: "Navi Mumbai, India",
   timezone: "Asia/Kolkata",
-  availability: "Immediate Joiner",
-
-  roles: [
-    "React applications",
-    "Java full-stack development",
-    "real-time applications",
-    "AI-powered workflows",
-  ],
-
+  roles: ["dashboards", "REST APIs", "full-stack apps", "AI workflows"],
   email: "bhosaleshubhangi333@gmail.com",
   github: "https://github.com/Shubhangi555",
   githubUser: "Shubhangi555",
-  linkedin:
-    "https://www.linkedin.com/in/shubhangi-bhosale-853144244/",
+  linkedin: "https://www.linkedin.com/in/shubhangi-bhosale-853144244/",
   site: "https://shubhangibhosale.vercel.app",
 };
 
-// ==================================================
-// PROFESSIONAL IMPACT
-// ==================================================
-
+// Every figure here comes straight from the résumé — keep it that way.
 export const impact = [
-  {
-    value: "1.9+",
-    label: "years of frontend development experience",
-  },
-  {
-    value: "30+",
-    label: "REST APIs integrated",
-  },
-  {
-    value: "7+",
-    label: "production modules delivered",
-  },
-  {
-    value: "200+",
-    label: "production bugs resolved",
-  },
+  { value: "~2", label: "years building production web applications" },
+  { value: "30+", label: "REST APIs integrated with TanStack Query & RTK" },
+  { value: "7", label: "production modules delivered in Proschool" },
+  { value: "200+", label: "bugs resolved across UI, API & state management" },
 ];
-
-// ==================================================
-// ABOUT
-// ==================================================
 
 export const about = {
   body: [
-    "Frontend Developer with nearly 2 years of experience building responsive and scalable web applications using React.js, TypeScript and modern frontend technologies. Experienced in REST API integration, state management, performance optimization and real-time application development.",
-
-    "Currently expanding into Java full-stack development with Spring Boot, Spring Data JPA and PostgreSQL, building end-to-end applications while strengthening backend development, database management and software architecture skills.",
+    "I'm a frontend developer in Navi Mumbai with nearly 2 years of experience building production web applications with React and TypeScript. I use Redux Toolkit and TanStack Query to handle the hard parts of state — caching, mutations, and keeping the UI honest about what the server knows.",
+    "I'm also growing into full stack: I build backends with Java, Spring Boot and PostgreSQL, and care about the parts users never notice — reusable components, controlled re-renders, code-split routes, and code the next developer can read without a map.",
   ],
-
   offClock: [
-    {
-      k: "Exploring",
-      v: "modern technologies and development practices",
-    },
-    {
-      k: "Building",
-      v: "full-stack applications and practical projects",
-    },
-    {
-      k: "Learning",
-      v: "Java, Spring Boot and software architecture",
-    },
+    { k: "Exploring", v: "new tech before it's mainstream" },
+    { k: "Studying", v: "Java, Spring Boot & backend architecture" },
+    { k: "Travelling", v: "and finding new places" },
   ],
-
   motto: "Keep learning, keep building, never stop growing.",
 };
-
-// ==================================================
-// PROFESSIONAL EXPERIENCE
-// ==================================================
 
 export const experience = [
   {
@@ -115,131 +66,74 @@ export const experience = [
     period: "Nov 2025 — Nov 2026",
     place: "Navi Mumbai",
     current: false,
-
     summary:
-      "Developed and maintained production web applications using React.js, TypeScript, Redux Toolkit and TanStack Query across multiple client projects.",
-
+      "Contributed to three client projects — Proschool, Ag Brain and BPO Box — developing production features with React.js and TypeScript.",
     modules: [
       "Marketplace",
-      "Admin Access / RBAC",
-      "Analytics & Charts",
-      "OCR / Document Processing",
-      "Book a Meeting",
-      "Voice Submission",
-      "Assignment Management",
+      "Admin RBAC",
+      "Analytics & charts",
+      "OCR",
+      "Book a meeting",
+      "Voice submission",
+      "Assignment management",
     ],
-
     points: [
-      "Delivered 7+ production modules across 3 client projects using React.js and TypeScript.",
-
-      "Integrated 30+ REST APIs using TanStack Query and Redux Toolkit, implementing data fetching, caching, mutations, asynchronous state management and error handling.",
-
-      "Resolved 200+ production bugs across UI, API integration and state management through systematic debugging and root-cause analysis.",
-
-      "Developed interactive dashboards and data visualisations using Recharts and implemented guided product tours using Driver.js.",
-
-      "Implemented Server-Sent Events (SSE) for AI-generated scorecard streaming and WebSocket-based real-time features.",
-
-      "Integrated third-party services including GreytHR, Hubstaff, Google Meet, email and calendar services.",
-
-      "Improved application performance using memoisation, controlled re-renders, code splitting and lazy loading; developed reusable components, custom hooks and shared utilities.",
-
-      "Collaborated with backend developers, designers, QA and product teams in Agile development cycles to deliver and maintain production features.",
+      "Proschool: developed seven modules — Marketplace, Admin RBAC, Analytics and Charts, OCR, Book a Meeting, Voice Submission and Assignment Management.",
+      "Resolved 200+ bugs across UI, API integration and state management, including SSE and WebSocket issues.",
+      "Ag Brain & BPO Box: integrated GreytHR and Hubstaff APIs for HR and time-tracking data synchronisation.",
+      "Developed an animated BPO Box landing page with Framer Motion and contributed to its AI-powered Scorecard module presenting call analysis and evaluation scores.",
+      "Integrated 30+ REST APIs with TanStack Query and Redux Toolkit — data fetching, caching, mutations and error handling; built Google Calendar / Meet scheduling.",
+      "Built interactive dashboards with Recharts and product tours with Driver.js.",
+      "Improved performance through memoisation, code splitting and lazy loading while building reusable components and custom hooks.",
     ],
-
-    award:
-      "Xcel Silver Club Certificate of Achievement — Arcitech, April 2026",
+    award: "Xcel Silver Club Certificate of Achievement — Arcitech, April 2026",
   },
-
   {
     version: "v1.0",
-    company: "Webtales IT Solutions",
+    company: "Webtales IT Solutions Pvt. Ltd.",
     role: "Frontend Developer Intern",
     period: "Jan 2025 — Jul 2025",
     place: "Navi Mumbai",
-
     summary:
-      "Developed responsive client-facing web interfaces by translating business requirements and design prototypes into functional user experiences.",
-
+      "Turned Figma / Adobe XD designs into pixel-accurate, responsive client interfaces.",
     points: [
-      "Built responsive interfaces using React.js, TypeScript, Tailwind CSS, HTML5, CSS3 and jQuery.",
-
+      "Built responsive client-facing interfaces with React.js, TypeScript, Tailwind CSS, HTML5, CSS3 and jQuery.",
       "Converted Figma and Adobe XD designs into pixel-accurate, cross-browser-compatible layouts.",
-
-      "Developed reusable React components to improve UI consistency and maintainability.",
-
-      "Debugged responsiveness and browser-compatibility issues using Chrome DevTools.",
-
-      "Collaborated with designers and developers to implement feedback and deliver interface improvements.",
+      "Developed reusable React components and resolved responsiveness, layout and browser-compatibility issues using Chrome DevTools.",
     ],
   },
 ];
-
-// ==================================================
-// EDUCATION
-// ==================================================
-
-export const education = [
-  {
-    institution: "Jnan Vikas Mandal's Degree College",
-    degree: "Bachelor of Science in Information Technology",
-    period: "Jul 2020 — Jun 2023",
-    grade: "CGPA: 8.8",
-  },
-];
-
-// ==================================================
-// PROJECTS
-// ==================================================
+// Education lives in the About section's spec list, not here — this list is work history only.
 
 // `code` / `live` links are hidden automatically while they are placeholders.
 // Projects without an `image` get a generated typographic cover.
-
 export const projects = [
   {
     title: "Employee Management System",
-    kind: "Full-stack · Java",
-
+    kind: "Full-stack",
     tags: [
-      "React",
-      "TypeScript",
       "Java",
       "Spring Boot",
       "Spring Data JPA",
-      "Hibernate",
       "PostgreSQL",
-      "REST APIs",
+      "React",
+      "TypeScript",
       "Vercel",
       "Render",
     ],
-
     summary:
-      "A full-stack employee management application built using React and Java Spring Boot, featuring RESTful APIs, database persistence and employee management functionality.",
-
+      "A full-stack employee management app with a Spring Boot REST API, PostgreSQL persistence and a React + TypeScript frontend.",
     highlights: [
-      "Developed REST APIs using Java and Spring Boot.",
-
-      "Implemented layered backend architecture using Controller, Service and Repository layers.",
-
-      "Integrated Spring Data JPA and PostgreSQL for database persistence.",
-
-      "Built a responsive frontend using React and TypeScript.",
-
-      "Connected frontend and backend through REST API integration.",
-
-      "Configured frontend and backend deployment using Vercel and Render.",
+      "Employee CRUD operations through REST APIs",
+      "Pagination, sorting, validation and exception handling with Spring Data JPA",
+      "Frontend deployed on Vercel, backend on Render",
     ],
-
-    live:
-      "https://employee-management-system-frontend-lime.vercel.app",
-
-    code: "#",
+    live: "#", // TODO: add live demo URL
+    code: "#", // TODO: add GitHub URL
   },
-
   {
     title: "AI Interview Simulator",
-    kind: "Product · Concept",
-
+    kind: "Full-stack · AI",
     tags: [
       "React",
       "TypeScript",
@@ -250,35 +144,22 @@ export const projects = [
       "Zod",
       "Vercel",
     ],
-
     image: aiinterview,
-
     summary:
-      "A voice-first mock interview application that generates AI-powered questions, captures spoken answers, provides rubric-based feedback and creates personalised performance reports.",
-
+      "An AI-powered mock interview platform that generates role-specific questions, captures voice answers with the Web Speech API and evaluates responses with the Gemini API.",
     highlights: [
-      "Live speech-to-text with audio recording and a real-time microphone level meter.",
-
-      "AI scoring per answer based on relevance, structure, depth and communication.",
-
-      "Interviewer follow-up questions based on previous answers.",
-
-      "Personalised end-of-session report with practice recommendations and score trend charts.",
-
-      "Light and dark themes with accessible, mobile-friendly layouts.",
-
-      "Demo mode with a 95-question role-aware question bank and live Gemini API integration through a secure server proxy.",
+      "Live speech-to-text with audio recording and a real-time mic level meter",
+      "AI scoring per answer (relevance, structure, depth, communication) with follow-up questions",
+      "Personalised end-of-session report with a practice plan, plus history and a score trend chart",
+      "Express.js + TypeScript backend with Zod validation; Gemini called through a secure server proxy",
+      "Demo mode with a 95-question, role-aware bank (no API key needed)",
     ],
-
     live: "https://ai-interview-simulator-live.vercel.app/",
-
     code: "#",
   },
-
   {
     title: "Pennywise - Expense Tracker",
     kind: "Full-stack",
-
     tags: [
       "React",
       "TypeScript",
@@ -289,323 +170,109 @@ export const projects = [
       "Vercel",
       "Render",
     ],
-
     image: pennywise,
-
     summary:
-      "A deployed personal finance application for tracking income and expenses, managing monthly category budgets and analysing financial activity with secure, user-specific data management.",
-
+      "A deployed personal finance app with JWT authentication and REST APIs backed by PostgreSQL: track income and expenses, set monthly budgets, and visualise spending trends.",
     highlights: [
-      "Developed secure REST APIs with bcrypt password hashing, JWT authentication and rate-limited login.",
-
-      "Implemented per-user data isolation and server-side validation.",
-
-      "Built monthly budgets with live progress tracking and custom categories.",
-
-      "Added search, filters, infinite scrolling and CSV export functionality.",
-
-      "Developed interactive Recharts dashboards for spending trends and expense categories.",
-
-      "Deployed using Vercel, Render and Neon PostgreSQL with versioned database migrations.",
+      "Secure REST API: bcrypt + JWT auth, rate-limited login, per-user data isolation",
+      "Budgets with live progress, plus custom categories per user",
+      "Search, filters, infinite scroll and CSV export",
+      "Interactive Recharts dashboards for spending trends and expense categories",
+      "Live on Vercel + Render + Neon Postgres, with versioned DB migrations",
     ],
-
     live: "https://penny-wise-live.vercel.app/",
-
     code: "#",
   },
-
-  {
-    title: "LiveChat",
-    kind: "Full-stack · Realtime",
-
-    tags: [
-      "TypeScript",
-      "React",
-      "WebSockets",
-      "JWT",
-    ],
-
-    image: liveChat,
-
-    summary:
-      "A real-time chat application with JWT authentication, multi-room messaging, live typing indicators and automatic reconnection functionality.",
-
-    highlights: [
-      "Implemented WebSocket-based real-time communication.",
-
-      "Developed multi-room messaging functionality.",
-
-      "Added live typing indicators and automatic reconnection logic.",
-
-      "Implemented end-to-end TypeScript.",
-    ],
-
-    live: "https://live-chat-app-blue.vercel.app/",
-
-    code: "#",
-  },
-
   {
     title: "CSC Service Portal",
     kind: "Client · Production",
-
-    tags: [
-      "React",
-      "PHP",
-      "MySQL",
-      "i18n",
-    ],
-
+    tags: ["React", "PHP", "MySQL", "i18n"],
     image: project1,
-
     summary:
-      "A production Common Service Center portal with English and Marathi language support, light and dark theming, dynamic blog management, service listings and enquiry forms.",
-
+      "A production Common Service Center portal with English & Marathi support, light/dark theming, dynamic blog management, service listings and enquiry forms.",
     highlights: [
-      "Implemented multilingual interfaces in English and Marathi.",
-
-      "Worked on performance, accessibility and SEO improvements.",
-
-      "Deployed and maintained the application on Hostinger.",
+      "Multilingual UI (EN / मराठी)",
+      "Performance, accessibility & SEO tuning",
+      "Deployed and maintained on Hostinger",
     ],
-
     live: "https://shreeservz.com",
-
     code: "#",
   },
-
+  {
+    title: "LiveChat",
+    kind: "Full-stack · Realtime",
+    tags: ["TypeScript", "React", "WebSockets", "JWT"],
+    image: liveChat,
+    summary:
+      "A real-time chat application with JWT auth, multi-room messaging, live typing indicators and auto-reconnect logic.",
+    highlights: [
+      "WebSocket transport with reconnect",
+      "Typing indicators & rooms",
+      "End-to-end TypeScript",
+    ],
+    live: "https://live-chat-app-blue.vercel.app/",
+    code: "#",
+  },
   {
     title: "TaskFlow Dashboard",
     kind: "Product · Concept",
-
-    tags: [
-      "React",
-      "Valtio",
-    ],
-
+    tags: ["React", "Valtio"],
     image: taskDashboard,
-
     summary:
-      "A task management dashboard inspired by Jira and Zoho, featuring task assignment, status tracking, custom tags and switchable Kanban and List views.",
-
+      "A task management dashboard in the spirit of Jira and Zoho — task assignment, status tracking, custom tags and switchable Kanban / List views.",
     highlights: [
-      "Implemented drag-and-drop Kanban board functionality.",
-
-      "Used proxy-based state management with Valtio.",
-
-      "Developed customisable dashboard themes.",
-
-      "Created task management and status tracking interfaces.",
+      "Drag-and-drop Kanban board",
+      "Proxy-based state with Valtio",
+      "Customisable dashboard themes",
     ],
-
     live: "https://valtiotaskmanagement.vercel.app",
-
     code: "#",
   },
-
   {
     title: "FoodKing",
     kind: "Product · Concept",
-
-    tags: [
-      "React",
-      "Framer Motion",
-    ],
-
+    tags: ["React", "Framer Motion"],
     image: foodOrdering,
-
     summary:
-      "A responsive food ordering platform featuring category browsing, cart management, wishlist functionality, tabbed menus, sliders and load-more pagination.",
-
+      "A responsive food ordering platform with category browsing, cart, wishlist, tabbed menus, sliders and load-more pagination.",
     highlights: [
-      "Implemented scroll-driven animations using Framer Motion.",
-
-      "Developed cart and wishlist state management.",
-
-      "Created mobile-first responsive layouts.",
-
-      "Added category browsing and load-more pagination.",
+      "Scroll-driven motion with Framer Motion",
+      "Cart & wishlist state",
+      "Mobile-first responsive layouts",
     ],
-
-    live: "#",
-
-    code: "#",
+    live: "https://your-demo-link.com",
+    code: "https://github.com/YOUR_USERNAME/foodiehub",
   },
 ];
 
-// ==================================================
-// TECHNICAL SKILLS
-// ==================================================
-
-// `level` drives the semver-style label in the package.json view.
+// `level` drives the semver-style label in the package.json view (purely decorative).
 // Items without an `icon` render a monogram tile.
-
 export const stack = [
-  // Frontend
-  {
-    name: "react",
-    label: "React.js",
-    icon: ReactIcon,
-    level: "^18.3.0",
-  },
-  {
-    name: "nextjs",
-    label: "Next.js",
-    mono: "N",
-    level: "14+",
-  },
-  {
-    name: "typescript",
-    label: "TypeScript",
-    icon: Typescript,
-    level: "^5.4.0",
-  },
-  {
-    name: "javascript",
-    label: "JavaScript",
-    icon: Javascript,
-    level: "ES2024",
-  },
-  {
-    name: "html-css",
-    label: "HTML5 / CSS3",
-    mono: "HC",
-    level: "Core",
-  },
-  {
-    name: "tailwindcss",
-    label: "Tailwind CSS",
-    icon: Tailwind,
-    level: "^3.4.0",
-  },
-  {
-    name: "@mui/material",
-    label: "Material UI",
-    icon: MUI,
-    level: "^5.15.0",
-  },
-
-  // State Management
-  {
-    name: "@reduxjs/toolkit",
-    label: "Redux Toolkit",
-    icon: Redux,
-    level: "^2.2.0",
-  },
-  {
-    name: "@tanstack/react-query",
-    label: "TanStack Query",
-    mono: "RQ",
-    level: "^5.0.0",
-  },
-
-  // Backend
-  {
-    name: "java",
-    label: "Java",
-    mono: "JV",
-    level: "Core",
-  },
-  {
-    name: "spring-boot",
-    label: "Spring Boot",
-    mono: "SB",
-    level: "Hands-on",
-  },
-  {
-    name: "spring-data-jpa",
-    label: "Spring Data JPA",
-    mono: "JPA",
-    level: "Hands-on",
-  },
-  {
-    name: "hibernate",
-    label: "Hibernate",
-    mono: "HB",
-    level: "ORM",
-  },
-  {
-    name: "node",
-    label: "Node.js / Express.js",
-    icon: Node,
-    level: "^4.19.0",
-  },
-
-  // Database
-  {
-    name: "postgresql",
-    label: "PostgreSQL",
-    icon: SQL,
-    level: "SQL",
-  },
-  {
-    name: "mysql",
-    label: "MySQL",
-    mono: "DB",
-    level: "SQL",
-  },
-
-  // API & Real-time
-  {
-    name: "realtime",
-    label: "REST APIs / SSE / WebSocket",
-    mono: "WS",
-    level: "Live",
-  },
+  { name: "react", label: "React.js", icon: ReactIcon, level: "^18.3.0" },
+  { name: "typescript", label: "TypeScript", icon: Typescript, level: "^5.4.0" },
+  { name: "javascript", label: "JavaScript", icon: Javascript, level: "ES2024" },
+  { name: "@reduxjs/toolkit", label: "Redux Toolkit", icon: Redux, level: "^2.2.0" },
+  { name: "@tanstack/react-query", label: "TanStack Query", mono: "RQ", level: "^5.0.0" },
+  { name: "@mui/material", label: "Material UI", icon: MUI, level: "^5.15.0" },
+  { name: "tailwindcss", label: "Tailwind CSS", icon: Tailwind, level: "^3.4.0" },
+  { name: "framer-motion", label: "Framer Motion", mono: "FM", level: "^11.0.0" },
+  { name: "java", label: "Core Java", mono: "J", level: "17" },
+  { name: "spring-boot", label: "Spring Boot / JPA", mono: "SB", level: "^3.2.0" },
+  { name: "realtime", label: "SSE / WebSocket", mono: "WS", level: "live" },
+  { name: "express", label: "Node / Express", icon: Node, level: "^4.19.0" },
+  { name: "pg", label: "PostgreSQL / MySQL", icon: SQL, level: "^8.11.0" },
 ];
-
-// ==================================================
-// DEVELOPMENT TOOLS
-// ==================================================
 
 export const tools = [
-  {
-    name: "vscode",
-    label: "VS Code",
-    icon: VSCode,
-  },
-  {
-    name: "chrome-devtools",
-    label: "Chrome DevTools",
-    icon: Chrome,
-  },
-  {
-    name: "git",
-    label: "Git / GitHub",
-    icon: Git,
-  },
-  {
-    name: "postman",
-    label: "Postman",
-    icon: Postman,
-  },
-  {
-    name: "hoppscotch",
-    label: "Hoppscotch",
-    mono: "H",
-  },
-  {
-    name: "vercel",
-    label: "Vercel",
-    mono: "▲",
-  },
-  {
-    name: "render",
-    label: "Render",
-    mono: "R",
-  },
-  {
-    name: "figma",
-    label: "Figma",
-    mono: "F",
-  },
+  { name: "vscode", label: "VS Code", icon: VSCode },
+  { name: "chrome-devtools", label: "DevTools", icon: Chrome },
+  { name: "git", label: "Git / GitHub", icon: Git },
+  { name: "postman", label: "Postman", icon: Postman },
+  { name: "hoppscotch", label: "Hoppscotch", mono: "H" },
+  { name: "maven", label: "Maven", mono: "M" },
+  { name: "vercel", label: "Vercel", mono: "▲" },
+  { name: "render", label: "Render", mono: "R" },
 ];
 
-// ==================================================
-// LINK VALIDATION
-// ==================================================
-
 export const isRealLink = (url) =>
-  Boolean(url) &&
-  url !== "#" &&
-  !/YOUR_USERNAME|your-demo-link/i.test(url);
+  Boolean(url) && url !== "#" && !/YOUR_USERNAME|your-demo-link/i.test(url);
