@@ -9,7 +9,7 @@ import foodOrdering from "./Assets/Projects/foodOrdering.png";
 import liveChat from "./Assets/Projects/liveChat.png";
 
 import Javascript from "./Assets/TechIcons/Javascript.svg";
-import Java from "./Assets/TechIcons/Java.svg;
+import Java from "./Assets/TechIcons/Java.svg";
 import Typescript from "./Assets/TechIcons/Typescript.svg";
 import ReactIcon from "./Assets/TechIcons/React.svg";
 import Redux from "./Assets/TechIcons/Redux.svg";
